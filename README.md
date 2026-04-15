@@ -23,20 +23,45 @@ A full-stack application for generating and managing quizzes.
    ```
 
 2. For the Backend:
-   ```bash
-   cd backend
-   npm install
-   cp .env.template .env  # Configure environment variables
-   npm start
-   ```
+  src/
+├── server.ts
+├── config/database.ts
+├── models/
+│   ├── User.ts
+│   ├── Course.ts
+│   └── Quiz.ts
+├── controllers/
+│   ├── authController.ts
+│   ├── courseController.ts
+│   └── dashboardController.ts
+├── routes/
+│   ├── auth.ts
+│   ├── courses.ts
+│   └── dashboard.ts
+├── middleware/
+│   ├── auth.ts
+│   └── errorHandler.ts
+└── services/
+    ├── qcmGenerator.ts
+    └── documentParser.ts
 
 3. For the Frontend:
-   ```bash
-   cd frontend
-   npm install
-   cp .env.template .env  # Configure environment variables
-   npm start
-   ```
+ src/
+├── pages/
+│   ├── Dashboard.tsx
+│   ├── CoursesPage.tsx
+│   ├── QuizPage.tsx
+│   ├── UploadCoursePage.tsx
+│   ├── LoginPage.tsx
+│   └── SettingsPage.tsx
+├── components/
+│   ├── FileUpload.tsx
+│   ├── QCMDisplay.tsx
+│   └── ui/ (shadcn components)
+├── contexts/
+│   └── AuthContext.tsx
+└── lib/
+    └── api.ts
 
 4. To run using Docker:
    ```bash
